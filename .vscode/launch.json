@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-WardAnalyticsBackendApplication<analytics>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.ward.analytics.WardAnalyticsBackendApplication",
+            "projectName": "analytics",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
